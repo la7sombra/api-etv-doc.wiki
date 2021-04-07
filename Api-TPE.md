@@ -1,7 +1,9 @@
 # Consumo API TVE
 
 > El API con la cual se calculan los dato de  **tromboprofilaxis** efectiva esta orientada a la recepción de data con la cual un motor de inferencia como sistema experto esta en capacidad de determinar la efectividad de la aplicación de los protocolos encaminados a prevenir la **tromboprofilaxis**
-> Todos nuestros sistemas estan aseguradado bajo OAuth 2.0 estándar abierto para la autorización de APIs, que nos permite compartir información entre sitios sin tener que compartir la identidad sonultar nuestra [Autenticación](../wiki/Autenticación)
+> Todos nuestros sistemas están asegurados bajo OAuth 2.0 estándar abierto para la autorización de APIs, que nos permite compartir información entre sitios sin tener que compartir la identidad consultar nuestra [Autenticación](../wiki/Autenticación)
+
+**Nota:** Todos nuestros servicios están asegurados por tanto todas las peticiones deberán ser consumidas bajo el estándar de OAuth 2.0, por tanto deberán ser consumidos enviando token de autorización [Errores conocidos](../wiki/Errores).  
 .
 ## EndPoint 
 > Para tal fin se destina como acceso al api la el siguiente path : 
