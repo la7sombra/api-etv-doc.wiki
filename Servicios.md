@@ -11,8 +11,10 @@
 > Para tal fin se destina como acceso al api la el siguiente path : 
 
 ```
-        URL: http://ec2-54-85-40-132.compute-1.amazonaws.com:3106
-	POST /administrator/api/v1/services
+        URL: http://ec2-54-85-40-132.compute-1.amazonaws.com:3106        
+	PATH /administrator/api/v1/services
+        METODO: POST
+
 ```
 > Respuesta esperada:
 
