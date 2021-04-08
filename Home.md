@@ -85,12 +85,6 @@ Content-Length: ...
 
 		fecha_egreso: date;
 
-		tipoFactor: string;
-
-		improve: string;
-
-		chest: string;
-
 		riesgo_sangrado: string;
 
 		fecha_inicio_trombo: string;
@@ -124,3 +118,10 @@ Content-Length: ...
 | tgf| number| 32 | Responde al valor de la tasa de filtración glomerular |
 | fecha_cx| date| "27/10/1988" | Responde a la pregunta: ¿Fecha de nacimiento? | 
 | fecha_egreso| date| "27/10/1988" | Responde a la pregunta: ¿Fecha de nacimiento? | 
+| riesgo_sangrado| string| "Bajo", "Medio", "Alto" | Responde a la pregunta: ¿Riesgo de sangrado? | 
+| fecha_inicio_trombo| date| "27/10/1988" | Responde a la pregunta: ¿Fecha en que inició la tromboprofilaxis? | 
+| tipo_tto_hx| object | ```json  {"label":"string"} ``` posibles valores para label "Farmacológico", "No Farmacológico"| Responde a la pregunta: ¿Tipo de tratamiento hospitalario? | 
+
+
+
+
