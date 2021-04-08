@@ -106,8 +106,8 @@ Content-Length: ...
 | **Propiedad** | **Tipo**  | **Posibles valores** | **Observaciones** |
 |--|--|--|--|
 | etv | string | "Si" o "No" | Responde a la pregunta:  | |
-|escala |Object | Objeto que responde a la entidad de escala | Consumir servicio tipo Get del api  [/administrator/api/v1/poll](#)|
-|service |Object | Objeto que responde a la entidad de service| Consumir servicio tipo Get del api  [administrator/api/v1/services](#)|
+|escala |Object | Objeto que responde a la entidad de escala | Consumir servicio tipo Get del api  [/administrator/api/v1/poll](../wiki/escala)|
+|service |Object | Objeto que responde a la entidad de service| Consumir servicio tipo Get del api  [administrator/api/v1/services](../wiki/servicios)|
 | description| string | "Cualquier observación" | Responde a la pregunta:  |
 | covid| string | "Si", "No", "No Reporta" | Responde a la pregunta: ¿Tienen covid? | 
 | sexo| string | "Hombre", "Mujer" | Responde a la pregunta: ¿Sexo? | 
@@ -127,8 +127,8 @@ Content-Length: ...
 | tipo_tto_hx| object | ```json  {"label":"string"} ``` posibles valores para label "Farmacológico", "No Farmacológico"| Responde a la pregunta: ¿Tipo de tratamiento hospitalario? |
 | molecula| object | ```json  {"label":"string"} ``` posibles valores para label nombre de la molécula utilizando nomenclatura camel case| Responde a la pregunta: ¿Qué molécula se uso para el tratamiento? |
 | dosis| number| 40 | Dosis indicada al paciente |
-| frecuencia| number| 40 | Frecuencia indicada al paciente |
-| dias_tto_hospitalizacion| number| 40 | Días de tratamiento indicado al paciente |
+| frecuencia| number| 24 | Frecuencia indicada al paciente |
+| dias_tto_hospitalizacion| number| 2 | Días de tratamiento indicado al paciente |
 | contraindicaciones| string| "Comentario texto libre" | Responde a la pregunta: ¿Tiene contraindicaciones? | 
 
 
