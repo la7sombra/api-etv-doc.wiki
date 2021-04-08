@@ -13,4 +13,15 @@
 ```
 	POST /administrator/api/v1/poll
 ```
+> Respuesta esperada:
+
+```json
+{
+  "status": 200,
+  "body": [
+	 {"_id":{"$oid":"5fbbc4f168304c438881ce2c"},"name":"CAPRINI-2010","label":"Caprini-2010","description":"Encuesta caprini 2010","workFlow":"ZSWF01","active":true,"__v":0}
+]
+}
+```
+
 
