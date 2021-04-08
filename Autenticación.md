@@ -16,7 +16,8 @@
 ### EndPoint
 ```
 URL: http://ec2-54-85-40-132.compute-1.amazonaws.com:3110
-POST /v1/api/oauth-v2/token
+PATH: /v1/api/oauth-v2/token
+METODO: POST 
 ```
 
 ### Cabeceras de la petición:
