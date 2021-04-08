@@ -91,7 +91,7 @@ Content-Length: ...
 
 		tipo_tto_hx: string;
 
-		molecula: string;
+		molecula: Object;
 
                 dosis: number;
 
