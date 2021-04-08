@@ -140,8 +140,13 @@ Content-Length: ...
 [
 {
    "etv":"RCOG-ANTENATAL",
-   "escala":"RCOG Antenatal- Pacientes Obstétricos",
-   "service":"RCOG ANTENATAL",
+   "poll":{
+      "name":"CAPRINI-2005",
+      "label":"Caprini-2005"
+   },
+   "service":{
+      "label":"Cirugía plástica"
+   },
    "cie10":{
       "value":{
          "code":"J001",
