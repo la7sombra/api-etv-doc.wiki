@@ -51,7 +51,7 @@ Content-Length: ...
 [{
 		etv: string;
 
-		escala: Object;
+		poll: Object;
 
 		service: Object;
 
@@ -106,7 +106,7 @@ Content-Length: ...
 | **Propiedad** | **Tipo**  | **Posibles valores** | **Observaciones** |
 |--|--|--|--|
 | etv | string | "Si" o "No" | Responde a la pregunta:  | |
-|escala |Object | Objeto que responde a la entidad de escala | Consumir servicio tipo Get del api  [/administrator/api/v1/poll](../wiki/escalas)|
+|poll|Object | Objeto que responde a la entidad de escala | Consumir servicio tipo Get del api  [/administrator/api/v1/poll](../wiki/escalas)|
 |service |Object | Objeto que responde a la entidad de service| Consumir servicio tipo Get del api  [administrator/api/v1/services](../wiki/servicios)|
 | cie10| Object | ```json  {"value":{"code":string, "description":string}} ``` | Donde code corresponde al código cie10 y description a la descripción del código cie10:  |
 | covid| Object | ```json  {"label":"string"} ``` "Si", "No", "No Reporta" | Responde a la pregunta: ¿Tienen covid? | 
