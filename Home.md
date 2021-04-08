@@ -139,7 +139,7 @@ Content-Length: ...
 
 [
 {
-   "etv":"RCOG-ANTENATAL",
+   "etv":"No",
    "poll":{
       "name":"CAPRINI-2005",
       "label":"Caprini-2005"
