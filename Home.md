@@ -93,9 +93,13 @@ Content-Length: ...
 
 		molecula: string;
 
-		contraindicaciones: string;
+                dosis: number;
 
+                frecuencia: number;
 
+                dias_tto_hospitalizacion: number;
+
+		contraindicaciones: string;                
 }]
 ``` 
 
@@ -109,10 +113,10 @@ Content-Length: ...
 | sexo| string | "Hombre", "Mujer" | Responde a la pregunta: ¿Sexo? | 
 | fac_nacimiento| date| "27/10/1988" | Responde a la pregunta: ¿Fecha de nacimiento? | 
 | peso| number| 70 | Responde a la pregunta: ¿peso del paciente? debe estar entre un rango de 0 a 300 kg | 
-| estatura| number| 1.50 | Responde a la pregunta: ¿Estatura del paciente? debe ser un numero entero con maximo tres decimales y no debe ser superior a 3 | 
+| estatura| number| 1.50 | Responde a la pregunta: ¿Estatura del paciente? debe ser un numero entero con máximo tres decimales y no debe ser superior a 3 | 
 | edad| number| 25 | Responde a la pregunta: ¿Edad del paciente? debe ser un numero entero no mayor a 150 | 
 | rango_edad| string| "Menor a 40 Años" o "40 a 59 Años" o "60 a 74 Años" o "75 años o mayor" | | 
-| imc| number| 25.26 | Numerico que responde al calculo del indice de masa corporal y soporta hasta dos decimales | 
+| imc| number| 25.26 | Numerico que responde al calculo del índice de masa corporal y soporta hasta dos decimales | 
 | creatinina| string| "SI" o "NO" | Responde a la pregunta: ¿Tiene creatinina el paciente? | 
 | value| number| 32 | Responde al valor de la creatinina |
 | tgf| number| 32 | Responde al valor de la tasa de filtración glomerular |
@@ -122,6 +126,9 @@ Content-Length: ...
 | fecha_inicio_trombo| date| "27/10/1988" | Responde a la pregunta: ¿Fecha en que inició la tromboprofilaxis? | 
 | tipo_tto_hx| object | ```json  {"label":"string"} ``` posibles valores para label "Farmacológico", "No Farmacológico"| Responde a la pregunta: ¿Tipo de tratamiento hospitalario? |
 | molecula| object | ```json  {"label":"string"} ``` posibles valores para label nombre de la molécula utilizando nomenclatura camel case| Responde a la pregunta: ¿Qué molécula se uso para el tratamiento? |
+| dosis| number| 40 | Dosis indicada al paciente |
+| frecuencia| number| 40 | Frecuencia indicada al paciente |
+| dias_tto_hospitalizacion| number| 40 | Días de tratamiento indicado al paciente |
 | contraindicaciones| string| "Comentario texto libre" | Responde a la pregunta: ¿Tiene contraindicaciones? | 
 
 
