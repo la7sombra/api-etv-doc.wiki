@@ -132,8 +132,58 @@ Content-Length: ...
 | dias_tto_hospitalizacion| number| 2 | Días de tratamiento indicado al paciente |
 | contraindicaciones| string| "Comentario texto libre" | Responde a la pregunta: ¿Tiene contraindicaciones? | 
 
+### Ejemplo Body 
 
 
+```json  
+
+[
+{
+  "etv": "RCOG-ANTENATAL",
+  "escala": "RCOG Antenatal- Pacientes Obstétricos",
+  "service": "RCOG ANTENATAL",
+  "cie10": {"value":
+						{
+							"code":"J001",
+							"description":"Dolor "
+						}
+					 },
+  "covid": {
+		"label":"SI"
+	},
+	"sexo": {
+		"label":"Mujer"
+	},
+	"fac_nacimiento":"13/03/2021",
+	"peso":80,
+	"estatura":1.8,
+	"edad":35,
+	"rango_edad":"Menor a 40 Años",
+	"imc":35.2,
+	"procedimiento": {
+		"label":"Reemplazo articular programado"
+	},
+	"creatinina":"Si",
+	"value":35,
+	"tgf":29,
+	"fecha_cx":"13/03/2021",
+	"fecha_egreso":"13/03/2021",
+	"riesgo_sangrado":"Alto",
+	"fecha_inicio_trombo":"13/03/2021",
+	"tipo_tto_hx":{
+		"label":"Farmacológico"
+	},
+	"molecula":{
+		"label":"Enoxaparina"
+	},
+	"dosis":40,
+	"frecuencia":24,
+	"dias_tto_hospitalizacion":2,
+	"contraindicaciones":"Ninguna"
+}
+]
+
+ ```
 
 
 
