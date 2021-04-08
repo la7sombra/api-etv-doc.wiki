@@ -106,7 +106,7 @@ Content-Length: ...
 | **Propiedad** | **Tipo**  | **Posibles valores** | **Observaciones** |
 |--|--|--|--|
 | etv | string | "Si" o "No" | Responde a la pregunta:  | |
-|escala |Object | Objeto que responde a la entidad de escala | Consumir servicio tipo Get del api  [/administrator/api/v1/poll](../wiki/escala)|
+|escala |Object | Objeto que responde a la entidad de escala | Consumir servicio tipo Get del api  [/administrator/api/v1/poll](../wiki/escalas)|
 |service |Object | Objeto que responde a la entidad de service| Consumir servicio tipo Get del api  [administrator/api/v1/services](../wiki/servicios)|
 | description| string | "Cualquier observación" | Responde a la pregunta:  |
 | covid| string | "Si", "No", "No Reporta" | Responde a la pregunta: ¿Tienen covid? | 
