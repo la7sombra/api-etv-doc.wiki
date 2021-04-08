@@ -57,7 +57,7 @@ Content-Length: ...
 
 		cie10: Object;
 
-		covid: string;
+		covid: Object;
 
 		sexo: string;
 
@@ -109,7 +109,7 @@ Content-Length: ...
 |escala |Object | Objeto que responde a la entidad de escala | Consumir servicio tipo Get del api  [/administrator/api/v1/poll](../wiki/escalas)|
 |service |Object | Objeto que responde a la entidad de service| Consumir servicio tipo Get del api  [administrator/api/v1/services](../wiki/servicios)|
 | cie10| Object | ```json  {"value":{"code":string, "description":string}} ``` | Donde code corresponde al código cie10 y description a la descripción del código cie10:  |
-| covid| string | "Si", "No", "No Reporta" | Responde a la pregunta: ¿Tienen covid? | 
+| covid| Object | ```json  {"label":"string"} ``` "Si", "No", "No Reporta" | Responde a la pregunta: ¿Tienen covid? | 
 | sexo| string | "Hombre", "Mujer" | Responde a la pregunta: ¿Sexo? | 
 | fac_nacimiento| date| "27/10/1988" | Responde a la pregunta: ¿Fecha de nacimiento? | 
 | peso| number| 70 | Responde a la pregunta: ¿peso del paciente? debe estar entre un rango de 0 a 300 kg | 
