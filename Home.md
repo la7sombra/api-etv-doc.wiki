@@ -61,8 +61,6 @@ Content-Length: ...
 
 		sexo: string;
 
-		factores: string;
-
 		fac_nacimiento: date;
 
 		peso: number;
