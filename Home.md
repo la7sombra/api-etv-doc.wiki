@@ -59,7 +59,7 @@ Content-Length: ...
 
 		covid: Object;
 
-		sexo: string;
+		sexo: Object;
 
 		fac_nacimiento: date;
 
@@ -110,7 +110,7 @@ Content-Length: ...
 |service |Object | Objeto que responde a la entidad de service| Consumir servicio tipo Get del api  [administrator/api/v1/services](../wiki/servicios)|
 | cie10| Object | ```json  {"value":{"code":string, "description":string}} ``` | Donde code corresponde al código cie10 y description a la descripción del código cie10:  |
 | covid| Object | ```json  {"label":"string"} ``` "Si", "No", "No Reporta" | Responde a la pregunta: ¿Tienen covid? | 
-| sexo| string | "Hombre", "Mujer" | Responde a la pregunta: ¿Sexo? | 
+| sexo| Object | ```json  {"label":"string"} ``` Posilbes valores "Hombre", "Mujer" | Responde a la pregunta: ¿Sexo? | 
 | fac_nacimiento| date| "27/10/1988" | Responde a la pregunta: ¿Fecha de nacimiento? | 
 | peso| number| 70 | Responde a la pregunta: ¿peso del paciente? debe estar entre un rango de 0 a 300 kg | 
 | estatura| number| 1.50 | Responde a la pregunta: ¿Estatura del paciente? debe ser un numero entero con máximo tres decimales y no debe ser superior a 3 | 
