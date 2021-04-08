@@ -10,7 +10,8 @@
 
 ```
         URL: http://ec2-54-85-40-132.compute-1.amazonaws.com:3106
-	POST /administrator/api/v1/tve-masive
+        PATH: /administrator/api/v1/tve-masive
+        METODO: POST
 ```
 
 ### Cabeceras de la petición:
