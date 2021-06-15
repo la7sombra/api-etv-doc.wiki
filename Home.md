@@ -92,6 +92,10 @@ Content-Length: ...
 		tipo_tto_hx: string;
 
 		molecula: Object;
+    
+                recibio_tto_etv: string;
+
+                requiere_tto_etv_farcologico: string;
 
                 dosis: number;
 
@@ -127,6 +131,8 @@ Content-Length: ...
 | fecha_inicio_trombo| date| "27/10/1988" | Responde a la pregunta: ¿Fecha en que inició la tromboprofilaxis? | 
 | tipo_tto_hx| object | ```json  {"label":"string"} ``` posibles valores para label "Farmacológico", "No Farmacológico"| Responde a la pregunta: ¿Tipo de tratamiento hospitalario? |
 | molecula| object | ```json  {"label":"string"} ``` posibles valores para label nombre de la molécula utilizando nomenclatura camel case| Responde a la pregunta: ¿Qué molécula se uso para el tratamiento? |
+| recibio_tto_etv| boolean| true o false => valor por default true | El paciente recibió tratamiento para la prevención de trombosis|
+| requiere_tto_etv_farcologico| boolean| true o false => valor por default true | El paciente requiere de tratamiento farmacológico para la prevención de trombosis|
 | dosis| number| 40 | Dosis indicada al paciente |
 | frecuencia| number| 24 | Frecuencia indicada al paciente |
 | dias_tto_hospitalizacion| number| 2 | Días de tratamiento indicado al paciente |
