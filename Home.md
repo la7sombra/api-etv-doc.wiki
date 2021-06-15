@@ -22,11 +22,11 @@ Accept: application/json
 
 Content-Type: application/json
 
-realm: 3af1acc1-02c2-11eb-8967-1baaf9df22a3
+realm: 3af1acc1-02c2-11eb-8967-1baaf9b822a3
 
-client_id: 3af1acc0-02c2-11eb-8967-1bacb9b822a3
+client_id: 3af1acc0-02c2-11eb-8967-1baaf9b822a3
 
-client_secret: 41544ec1-02c1-11eb-9ea3-e95ca094cbcb
+client_secret: 41544ec1-02c1-11eb-9ea3-e95ca094bbcb
 
 authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyZWFsbSI6IjNhZjFhY2MxLTAyYzItMTFlYi04OTY3LTFiYWFmOWI4MjJhMyIsImNsaWVudF9pZCI6IjNhZjFhY2MwLTAyYzItMTFlYi04OTY3LTFiYWFmOWI4MjJhMyIsImNsaWVudF9zZWNyZXQiOiI0MTU0NGVjMS0wMmMxLTExZWItOWVhMy1lOTVjYTA5NGJiY2IiLCJpYXQiOjE2MTQyMzQyOTN9.6BuNFDwCk2pQNNTSgYxooEQWy61XUqVDqFjpDwnuV3k
 
