@@ -21,14 +21,17 @@ METODO: POST
 ```
 
 ### Cabeceras de la petición:
+- Datos funcionales para ambiente de pruebas
 ```
-Host: authorization-server.com
-
 Accept: application/json
 
 Content-Type: application/json
 
-Content-Length: ...
+realm: 3af1acc1-02c2-11eb-8967-1baaf9b822a3
+
+client_id: 3af1acc0-02c2-11eb-8967-1baaf9b822a3
+
+client_secret: 41544ec1-02c1-11eb-9ea3-e95ca094bbcb
 ```
 
   
