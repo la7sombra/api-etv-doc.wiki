@@ -121,7 +121,7 @@ Content-Length: ...
 | edad| number| 25 | Responde a la pregunta: ¿Edad del paciente? debe ser un numero entero no mayor a 150 | 
 | rango_edad| string| "Menor a 40 Años" o "40 a 59 Años" o "60 a 74 Años" o "75 años o mayor" | | 
 | imc| number| 25.26 | Numerico que responde al calculo del índice de masa corporal y soporta hasta dos decimales | 
-| procedimiento| object | ```json  {"label":"string"} ``` | Responde a la pregunta: ¿procedimiento realizado? |
+| procedimiento| object | ```json  {"label":"string", "value":"Number"} ``` |  Consumir servicio tipo Get del api  [/administrator/api/v1/medical-procedures](../wiki/escalas) |
 | creatinina| string| "Si" o "No" | Responde a la pregunta: ¿Tiene creatinina el paciente? | 
 | value| number| 32 | Responde al valor de la creatinina |
 | tgf| number| 32 | Responde al valor de la tasa de filtración glomerular |
