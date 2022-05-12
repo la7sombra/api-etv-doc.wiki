@@ -111,7 +111,7 @@ Content-Length: ...
 |--|--|--|--|
 | etv | string | "Si" o "No" | Responde a la pregunta:  | |
 |poll|Object | Objeto que responde a la entidad de escala | Consumir servicio tipo Get del api  [/administrator/api/v1/poll](../wiki/escalas)|
-|service |Object | Objeto que responde a la entidad de service| Consumir servicio tipo Get del api  [administrator/api/v1/services](../wiki/servicios)|
+|service |Object | Objeto que responde a la entidad de service| Consumir servicio tipo Get del api  [administrator/api/v1/services](../wiki/Servicios)|
 | cie10| Object | ```json  {"value":{"code":string, "description":string}} ``` | Donde code corresponde al código cie10 y description a la descripción del código cie10:  |
 | covid| Object | ```json  {"label":"string"} ``` "Si", "No", "No Reporta" | Responde a la pregunta: ¿Tienen covid? | 
 | sexo| Object | ```json  {"label":"string"} ``` Posilbes valores "Hombre", "Mujer" | Responde a la pregunta: ¿Sexo? | 
