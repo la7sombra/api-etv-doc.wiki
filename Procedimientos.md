@@ -11,7 +11,7 @@
 > Para tal fin se destina como acceso al api la el siguiente path : 
 
 ```
-        URL: https://m-zs-auth-uat.azurewebsites.net
+        URL: https://m-zn-back-uat.azurewebsites.net
         PATH: /administrator/api/v1/medical-procedures
         METODO: GET
 ```
