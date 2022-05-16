@@ -11,7 +11,7 @@
 > Para tal fin se destina como acceso al api la el siguiente path : 
 
 ```
-        URL: http://ec2-54-85-40-132.compute-1.amazonaws.com:3106
+        URL: https://m-zs-auth-uat.azurewebsites.net
         PATH: /administrator/api/v1/medical-procedures
         METODO: GET
 ```
